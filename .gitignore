@@ -1,0 +1,18 @@
+# Data files (never commit raw data)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
